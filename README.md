@@ -19,9 +19,19 @@ One episode a day, written for one person, from the small true details of his ni
 
 ## Run it
 
+Print the whole series so far, exactly as entered:
+
 ```sh
 python3 main.py
 ```
+
+Or print a single episode — its text plus the two ways it ends with:
+
+```sh
+python3 main.py --episode 1
+```
+
+Asking for an episode that has not been written yet exits with an error naming the episodes that exist so far, so `--episode` doubles as a check on how far the series has grown.
 
 ---
 
