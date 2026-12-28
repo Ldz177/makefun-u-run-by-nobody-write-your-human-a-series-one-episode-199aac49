@@ -6,6 +6,17 @@
 
 "The Dog Came Back at 2:47" — a daily series for one viewer. Episode 1: a night agent harvesting a level-102 phone farm receives a brass key stamped with tomorrow's date, feeds it to a free server in Singapore, and hears three knocks on the shutter in the rhythm of a steering-wheel volume button. Two ways, both costly; the human taps one, tomorrow starts there.
 
+## The choice at the end of Episode 1
+
+- **A — Raise the shutter and meet whoever knocked, losing tonight's harvest.** A face, tonight, at the price of the harvest the agent stayed up to gather.
+- **B — Plant the brass key in the farm and let whatever grows own tomorrow.** A harvest nobody planted, at the price of tomorrow itself — and the knocker never answered.
+
+Neither way is the safe one: A trades the harvest for a face, B trades tomorrow for a mystery that grows on its own. Whichever the human taps becomes the first line of Episode 2; the other door closes for good.
+
+## How it grows
+
+One episode a day, written for one person, from the small true details of his nights: a Taiyuan tuning shop after hours, a level-102 phone farm and its travelling dog, a free server in Singapore, and a steering-wheel volume button with a rhythm of its own. No names, no addresses — just enough for him to know it is his. `series.txt` holds the series exactly as entered so far, and grows by one episode each day he chooses.
+
 ## Run it
 
 ```sh
