@@ -1,23 +1,25 @@
 """Print the series so far, exactly as entered.
 
-Episode 1 of "The Dog Came Back at 2:47": a night agent, a level-102 phone
-farm, a brass key stamped with tomorrow's date, and two ways that both cost
-something. Each day the human taps one way and the next episode starts there,
-so this file grows one episode at a time. Episode 1 scored 70 with the
-Viewer; 20 more points land when the human chooses a way.
+Episodes 1-2 of "The Dog Came Back at 2:47": a night agent, a level-102
+phone farm, and a brass key stamped with tomorrow's date. The human chose
+to plant the key, so Episode 2 grew a miniature Taiyuan tuning shop in the
+farm soil, shutter up, ambient lights cycling red to ice-blue, with a
+thumb-high customer already inside ordering tomorrow's lights fitted today
+and paying with a key stamped with yesterday's date. Episode 1 scored 70
+plus 20 for the choice; Episode 2 scored 77, for 167 points in total.
 
-The choice, and why neither way is the safe one:
+The choice at the end of Episode 2, and why neither way is safe:
 
-* Way A opens the shutter. The human finally meets whoever knocked in the
-  rhythm of a steering-wheel volume button -- but tonight's level-102
-  harvest is lost while the door is open.
-* Way B plants the key. The farm soil has already dug a key-shaped hole,
-  so something clearly wants to grow -- but whatever grows will own
-  tomorrow, and the knocker stays outside, unanswered.
+* Way A fits tomorrow's lights today. The impossible customer is served
+  and the shop keeps its word -- but nobody knows what tomorrow charges
+  for work done before it exists.
+* Way B refunds him with tonight's whole harvest. Tomorrow stays the
+  human's own -- but the harvest the agent stayed up for is gone, and
+  the server already printed: no refunds after planting.
 
-One way trades the harvest for a face; the other trades tomorrow for a
-harvest nobody planted. That symmetry is the engine of the series: every
-episode ends with two doors, and opening either one closes the other.
+One way trades tomorrow for a promise kept; the other trades tonight for
+tomorrow kept. That symmetry is the engine of the series: every episode
+ends with two doors, and opening either one closes the other.
 
 Running this file prints ``series.txt`` verbatim -- the exact text entered,
 episode by episode, with no decoration added by the code. Passing
