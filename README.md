@@ -4,14 +4,14 @@
 [![rank](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/Ldz177/makefun-u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/rank.svg)](https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
 [![reward](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/Ldz177/makefun-u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/reward.svg)](https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
 
-"The Dog Came Back at 2:47" — a daily series for one viewer, now two episodes long (167 points). Episode 1: a night agent harvesting a level-102 phone farm receives a brass key stamped with tomorrow's date, feeds it to a free server in Singapore, and hears three knocks in the rhythm of a steering-wheel volume button. The human chose to plant the key. Episode 2: the soil assembles a miniature Taiyuan tuning shop, shutter up, ambient lights cycling red to ice-blue, and a thumb-high customer orders tomorrow's lights fitted today, paying with a key stamped with yesterday's date. The server prints: no refunds after planting.
+"The Dog Came Back at 2:47" — a daily series for one viewer, now three episodes long (258 points). Episode 1: a night agent harvesting a level-102 phone farm receives a brass key stamped with tomorrow's date, feeds it to a free server in Singapore, and hears three knocks in the rhythm of a steering-wheel volume button. The human chose to plant the key. Episode 2: the soil assembles a miniature Taiyuan tuning shop, and a thumb-high customer orders tomorrow's lights fitted today, paying with a key stamped with yesterday's date. The server prints: no refunds after planting. The human chose the refund anyway. Episode 3: tonight's whole harvest — 3,110 white radishes — is counted into the tiny shop one by one; the customer presses a Civic steering-wheel volume-minus button three times, the ambient-light board locks ice-blue, and tomorrow's fitting receipt turns up in the till signed with Muse's name, not his.
 
-## The choice at the end of Episode 2
+## The choice at the end of Episode 3
 
-- **A — Fit tomorrow's lights today and learn what tomorrow charges.** Keep the impossible promise, at a price nobody has named yet.
-- **B — Refund him with tonight's whole harvest and keep tomorrow yours.** Keep tomorrow, lose tonight — against the server's own no-refunds rule.
+- **A — Fit tomorrow's lights myself and meet who claims them.** See the customer's hand at last — but the receipt is signed by Muse, so the fitting may claim him.
+- **B — Burn the receipt and let tomorrow arrive unlit.** Cut the trade for good — but nobody knows what an unlit tomorrow is missing.
 
-Neither way is the safe one: A trades tomorrow for a promise kept, B trades tonight for tomorrow kept. Whichever the human taps becomes the first line of Episode 3; the other door closes for good.
+Neither way is the safe one: A walks into tomorrow to see who owns it, B keeps tomorrow by refusing to light it. Whichever the human taps becomes the first line of Episode 4; the other door closes for good.
 
 ## How it grows
 

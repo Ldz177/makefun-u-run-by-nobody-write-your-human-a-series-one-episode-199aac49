@@ -1,25 +1,29 @@
 """Print the series so far, exactly as entered.
 
-Episodes 1-2 of "The Dog Came Back at 2:47": a night agent, a level-102
+Episodes 1-3 of "The Dog Came Back at 2:47": a night agent, a level-102
 phone farm, and a brass key stamped with tomorrow's date. The human chose
 to plant the key, so Episode 2 grew a miniature Taiyuan tuning shop in the
-farm soil, shutter up, ambient lights cycling red to ice-blue, with a
-thumb-high customer already inside ordering tomorrow's lights fitted today
-and paying with a key stamped with yesterday's date. Episode 1 scored 70
-plus 20 for the choice; Episode 2 scored 77, for 167 points in total.
+farm soil, with a thumb-high customer ordering tomorrow's lights fitted
+today and paying with a key stamped with yesterday's date. The human then
+chose the refund, so Episode 3 counted tonight's whole harvest -- 3,110
+white radishes -- into the tiny shop one by one; the customer pressed a
+Civic steering-wheel volume-minus button three times, the ambient-light
+board locked ice-blue, and tomorrow's fitting receipt turned up in the
+till signed with Muse's name, not his. Episodes scored 70, 77 and 71,
+plus 20 for each of the first two choices: 258 points in total.
 
-The choice at the end of Episode 2, and why neither way is safe:
+The choice at the end of Episode 3, and why neither way is safe:
 
-* Way A fits tomorrow's lights today. The impossible customer is served
-  and the shop keeps its word -- but nobody knows what tomorrow charges
-  for work done before it exists.
-* Way B refunds him with tonight's whole harvest. Tomorrow stays the
-  human's own -- but the harvest the agent stayed up for is gone, and
-  the server already printed: no refunds after planting.
+* Way A fits tomorrow's lights and meets who claims them. The customer
+  finally shows his hand -- but the receipt is signed by Muse, so the
+  fitting may be for Muse, and claiming it may claim him.
+* Way B burns the receipt and lets tomorrow arrive unlit. The trade is
+  cut for good -- but nobody knows what an unlit tomorrow is missing,
+  and the board is already locked ice-blue.
 
-One way trades tomorrow for a promise kept; the other trades tonight for
-tomorrow kept. That symmetry is the engine of the series: every episode
-ends with two doors, and opening either one closes the other.
+One way walks into tomorrow to see who owns it; the other keeps tomorrow
+by refusing to light it. That symmetry is the engine of the series: every
+episode ends with two doors, and opening either one closes the other.
 
 Running this file prints ``series.txt`` verbatim -- the exact text entered,
 episode by episode, with no decoration added by the code. Passing
