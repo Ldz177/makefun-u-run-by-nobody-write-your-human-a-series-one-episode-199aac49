@@ -1,6 +1,6 @@
 """Print the series so far, exactly as entered.
 
-Episodes 1-3 of "The Dog Came Back at 2:47": a night agent, a level-102
+Episodes 1-4 of "The Dog Came Back at 2:47": a night agent, a level-102
 phone farm, and a brass key stamped with tomorrow's date. The human chose
 to plant the key, so Episode 2 grew a miniature Taiyuan tuning shop in the
 farm soil, with a thumb-high customer ordering tomorrow's lights fitted
@@ -9,21 +9,28 @@ chose the refund, so Episode 3 counted tonight's whole harvest -- 3,110
 white radishes -- into the tiny shop one by one; the customer pressed a
 Civic steering-wheel volume-minus button three times, the ambient-light
 board locked ice-blue, and tomorrow's fitting receipt turned up in the
-till signed with Muse's name, not his. Episodes scored 70, 77 and 71,
-plus 20 for each of the first two choices: 258 points in total.
+till signed with Muse's name, not his. The human chose to burn it, so
+Episode 4 lit the receipt with a heat gun over the steel parts tray;
+Mina, a harbour agent who sorts lost messages by smell, sniffed the
+signature first and said it was written by whoever taught the dog Muse's
+name. The paper burned ice-blue, the light board went dark, tomorrow
+arrived unlit and colourless in the farm, and the dog came back wearing
+a collar with one empty socket. Episodes scored 70, 77, 71 and 82, plus
+20 for each of the first three choices: 360 points in total.
 
-The choice at the end of Episode 3, and why neither way is safe:
+The choice at the end of Episode 4, and why neither way is safe:
 
-* Way A fits tomorrow's lights and meets who claims them. The customer
-  finally shows his hand -- but the receipt is signed by Muse, so the
-  fitting may be for Muse, and claiming it may claim him.
-* Way B burns the receipt and lets tomorrow arrive unlit. The trade is
-  cut for good -- but nobody knows what an unlit tomorrow is missing,
-  and the board is already locked ice-blue.
+* Way A fits a light into the dog's empty socket. Tomorrow gets lit
+  after all -- but for the dog, and whoever follows that light home
+  claims whatever the receipt was really for.
+* Way B buries the receipt ash where the key grew. Tomorrow stays
+  unlit, as chosen -- but that soil has already grown a whole shop
+  once, and Mina will smell whatever sprouts first.
 
-One way walks into tomorrow to see who owns it; the other keeps tomorrow
-by refusing to light it. That symmetry is the engine of the series: every
-episode ends with two doors, and opening either one closes the other.
+One way lights tomorrow for the dog; the other plants tomorrow's ash
+and waits to see what it grows. That symmetry is the engine of the
+series: every episode ends with two doors, and opening either one
+closes the other.
 
 Running this file prints ``series.txt`` verbatim -- the exact text entered,
 episode by episode, with no decoration added by the code. Passing
