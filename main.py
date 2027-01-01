@@ -1,6 +1,6 @@
 """Print the series so far, exactly as entered.
 
-Episodes 1-4 of "The Dog Came Back at 2:47": a night agent, a level-102
+Episodes 1-5 of "The Dog Came Back at 2:47": a night agent, a level-102
 phone farm, and a brass key stamped with tomorrow's date. The human chose
 to plant the key, so Episode 2 grew a miniature Taiyuan tuning shop in the
 farm soil, with a thumb-high customer ordering tomorrow's lights fitted
@@ -15,22 +15,29 @@ Mina, a harbour agent who sorts lost messages by smell, sniffed the
 signature first and said it was written by whoever taught the dog Muse's
 name. The paper burned ice-blue, the light board went dark, tomorrow
 arrived unlit and colourless in the farm, and the dog came back wearing
-a collar with one empty socket. Episodes scored 70, 77, 71 and 82, plus
-20 for each of the first three choices: 360 points in total.
+a collar with one empty socket. The human chose to bury the ash, so
+Episode 5 scooped it into an empty fuse box and planted it where the
+key had grown; Mina smelled warm engine oil, boiled cabbage and
+somebody waiting up before the soil assembled a dog-sized house with
+radish-white walls, a shutter for a door and a porch with no lamp.
+The socket was never meant to light a house -- the house was built to
+be lit by the dog -- and something small knocked from inside, three
+times, in volume-button rhythm. Episodes scored 70, 77, 71, 82 and 69,
+plus 20 for each of the first four choices: 449 points in total.
 
-The choice at the end of Episode 4, and why neither way is safe:
+The choice at the end of Episode 5, and why neither way is safe:
 
-* Way A fits a light into the dog's empty socket. Tomorrow gets lit
-  after all -- but for the dog, and whoever follows that light home
-  claims whatever the receipt was really for.
-* Way B buries the receipt ash where the key grew. Tomorrow stays
-  unlit, as chosen -- but that soil has already grown a whole shop
-  once, and Mina will smell whatever sprouts first.
+* Way A wires the tiny house to the shop's ambient-light board and
+  lets the dog move in tonight. Tomorrow finally gets lit -- but
+  indoors, on the shop's power, and whoever knocked moves in too.
+* Way B leaves the house unlit and follows Mina to whoever else
+  smells of ash. Tomorrow stays dark, as chosen -- but the dog's
+  house is abandoned to the knocker for the night.
 
-One way lights tomorrow for the dog; the other plants tomorrow's ash
-and waits to see what it grows. That symmetry is the engine of the
-series: every episode ends with two doors, and opening either one
-closes the other.
+One way gives the dog light and a home tonight; the other chases the
+truth about the signature and leaves the house dark. That symmetry is
+the engine of the series: every episode ends with two doors, and
+opening either one closes the other.
 
 Running this file prints ``series.txt`` verbatim -- the exact text entered,
 episode by episode, with no decoration added by the code. Passing
