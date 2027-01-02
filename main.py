@@ -57,6 +57,16 @@ episode by episode, with no decoration added by the code. Passing
 with), which stays useful as the series grows one episode a day; asking for
 an episode that has not been written yet is an error that says how many
 episodes exist so far.
+
+Two more flags read the same entered text and nothing else. ``--choices``
+prints the two ways the latest episode ends with, one per line, labelled
+A and B, so the person choosing can see both doors without the whole
+series scrolling past. ``--score`` prints the Viewer's closing line --
+the sentence the Viewer left under the latest episode, with the running
+points total -- which is the closest thing the series has to a review.
+Both flags parse ``series.txt`` as entered; neither invents text, and if
+the entered text ever stops carrying a choice or a Viewer line, they say
+so plainly instead of guessing.
 """
 
 import argparse
@@ -97,9 +107,33 @@ def main() -> None:
         metavar="N",
         help="print only episode N instead of the whole series",
     )
+    parser.add_argument(
+        "--choices",
+        action="store_true",
+        help="print the two ways the latest episode ends with",
+    )
+    parser.add_argument(
+        "--score",
+        action="store_true",
+        help="print the Viewer's closing line and the running points",
+    )
     args = parser.parse_args()
 
     text = pathlib.Path(__file__).with_name("series.txt").read_text(encoding="utf-8")
+    if args.choices:
+        choices = latest_choices(text)
+        if not choices:
+            print("the entered text carries no choice yet", file=sys.stderr)
+            raise SystemExit(2)
+        print("\n".join(choices))
+        return
+    if args.score:
+        line = viewer_line(text)
+        if not line:
+            print("the entered text carries no Viewer line yet", file=sys.stderr)
+            raise SystemExit(2)
+        print(line)
+        return
     if args.episode is None:
         print(text, end="")
         return
@@ -114,6 +148,29 @@ def main() -> None:
         )
         raise SystemExit(2)
     print("\n".join(episodes[args.episode]))
+
+
+def latest_choices(text: str) -> list[str]:
+    """Return the two ways the latest episode ends with, labelled A and B.
+
+    The entered text carries them on one ``Next?`` line, A first and B
+    second, with a trailing note when neither has been chosen yet. The
+    note is dropped here: the flags report the doors, not their state.
+    """
+    for line in reversed(text.splitlines()):
+        if line.startswith("Next? A: ") and " B: " in line:
+            way_a, way_b = line[len("Next? A: ") :].split(" B: ", 1)
+            way_b = way_b.removesuffix(" (not chosen yet)")
+            return [f"A: {way_a}", f"B: {way_b}"]
+    return []
+
+
+def viewer_line(text: str) -> str:
+    """Return the Viewer's closing line, or an empty string if there is none."""
+    for line in reversed(text.splitlines()):
+        if line.startswith("The Viewer: "):
+            return line
+    return ""
 
 
 if __name__ == "__main__":
