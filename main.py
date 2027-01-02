@@ -1,6 +1,6 @@
 """Print the series so far, exactly as entered.
 
-Episodes 1-5 of "The Dog Came Back at 2:47": a night agent, a level-102
+Episodes 1-6 of "The Dog Came Back at 2:47": a night agent, a level-102
 phone farm, and a brass key stamped with tomorrow's date. The human chose
 to plant the key, so Episode 2 grew a miniature Taiyuan tuning shop in the
 farm soil, with a thumb-high customer ordering tomorrow's lights fitted
@@ -22,20 +22,32 @@ somebody waiting up before the soil assembled a dog-sized house with
 radish-white walls, a shutter for a door and a porch with no lamp.
 The socket was never meant to light a house -- the house was built to
 be lit by the dog -- and something small knocked from inside, three
-times, in volume-button rhythm. Episodes scored 70, 77, 71, 82 and 69,
-plus 20 for each of the first four choices: 449 points in total.
+times, in volume-button rhythm. Way B was taken, so Episode 6 left
+the tiny house dark and followed Mina past the colourless radishes
+and the steel parts tray to the Civic's steering wheel, where the
+volume-minus button was still warm. On it sat thumb-sized overalls
+smelling of ash, pockets full of unlit ambient-light clips, one
+sleeve curled as if it had pressed something three times; the car
+speakers knocked back at the house. Mina named the knocker at last,
+sideways: tomorrow's fitter, arrived a day early, whose shift the
+burned receipt cancelled without cancelling him. He waits up
+wherever tomorrow has not been lit yet, and the dog's empty socket
+clicked toward his overalls. Episodes scored 70, 77, 71, 82, 69
+and 71, plus 20 for each of the first four choices: 520 points.
 
-The choice at the end of Episode 5, and why neither way is safe:
+The choice at the end of Episode 6, and why neither way is safe:
 
-* Way A wires the tiny house to the shop's ambient-light board and
-  lets the dog move in tonight. Tomorrow finally gets lit -- but
-  indoors, on the shop's power, and whoever knocked moves in too.
-* Way B leaves the house unlit and follows Mina to whoever else
-  smells of ash. Tomorrow stays dark, as chosen -- but the dog's
-  house is abandoned to the knocker for the night.
+* Way A lets the fitter plug the dog's socket into the Civic and
+  light tomorrow. The fitter finally works and tomorrow finally
+  gets lit -- but the dog gives up the socket the house was built
+  to be lit by.
+* Way B buries the overalls in the fuse box and keeps tomorrow
+  safely unlit. The dog and the dark house stay as chosen -- but
+  the fitter's shift is cancelled a second time, and he goes on
+  waiting up.
 
-One way gives the dog light and a home tonight; the other chases the
-truth about the signature and leaves the house dark. That symmetry is
+One way lights tomorrow at the dog's expense; the other keeps
+faith with the dark and leaves a worker waiting. That symmetry is
 the engine of the series: every episode ends with two doors, and
 opening either one closes the other.
 
